@@ -4,8 +4,6 @@ from fastapi import FastAPI
 import uvicorn
 import numpy as np
 import pandas as pd
-from typing import Union
-import io
 import cv2
 import pickle
 import base64
