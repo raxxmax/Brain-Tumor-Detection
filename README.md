@@ -142,7 +142,7 @@ Brain-Tumor-Detection/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/vidushiarya395/Brain-Tumor-Detection.git
+git clone https://github.com/raxxmax/Brain-Tumor-Detection.git
 cd Brain-Tumor-Detection
 ```
 
@@ -332,10 +332,10 @@ Please ensure your code follows the project's coding standards and includes appr
 
 ## 👨‍💻 Author
 
-**Vidushi Baliyan**
+**Rahul Sharma**
 
-[![Email](https://img.shields.io/badge/Email-Vidushibaliyan395%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Vidushibaliyan395@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-vidushiarya395-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vidushiarya395)
+[![Email](https://img.shields.io/badge/Email-raahulshaarmaa28%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raahulshaarmaa28@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-raxxmax-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raxxmax)
 
 ### 💬 Let's Connect!
 
@@ -363,7 +363,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 </p>
 
 <p align="center">
-  Made with ❤️ by <a href="https://github.com/vidushiarya395">Vidushi Baliyan</a>
+  Made with ❤️ by <a href="https://github.com/raxxmax">Rahul Sharma</a>
 </p>
 
 <p align="center">
